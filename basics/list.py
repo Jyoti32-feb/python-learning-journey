@@ -21,3 +21,5 @@ print(list1)
 
 list1.pop(2)
 print(list1)
+"""
+list is mutable and string is immutable """
